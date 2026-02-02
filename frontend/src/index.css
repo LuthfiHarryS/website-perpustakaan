@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #6f8f7b; /* hijau lembut */
+  --panel: rgba(255, 255, 255, 0.88);
+  --ink: #0f172a;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Small helpers for readability on top of Tailwind */
+.panel {
+  background: var(--panel);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
